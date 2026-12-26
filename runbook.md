@@ -3,7 +3,8 @@
 ## Deploy
 
 ```bash
-cd projects/p01-aws-iac
+git clone https://github.com/hassanelsherif/aws-infrastructure-as-code.git
+cd aws-infrastructure-as-code
 docker-compose up -d localstack
 cd terraform
 terraform init
